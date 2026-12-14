@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magical Spell Generator</title>
+</head>
+<body>
+    <style> 
+    body { 
+        font-family: sans-serif; 
+        text-align: center; 
+        padding: 2rem; 
+    } 
+    #ingredientsList { 
+        list-style: none; 
+        padding: 0; 
+    }
+     #spellArea { 
+       margin: 1.5rem auto;
+       padding: 2rem;
+       max-width: 400px;
+       min-height: 60px;
+       border: 2px solid #333;
+       border-radius: 8px;
+       font-size: 1.5rem;
+       font-weight: bold;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       transition: background-color 0.3s ease; 
+       } 
+       button {
+       padding: 0.6rem 1.2rem;
+       font-size: 1rem;
+       margin: 0.25rem;
+       cursor: pointer;
+       }
+       </style>
+  <h1> Welcome to the Magical Spell Generator!</h1> 
+  <div id="spellArea"></div>
+  <button id="generateButton">Generate Spell</button>
+  <button id="resetButton">Reset</button>
+  <ul id="ingredientsList">
+    <li>Dragonscale</li>
+    <li>Phoenix Feather</li>
+    <li>Unicorn Horn</li>
+  </ul>
+  <script src="script.js"></script>
+</body>
+</html>
